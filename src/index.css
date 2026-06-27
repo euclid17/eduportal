@@ -1,0 +1,84 @@
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&family=Gowun+Dodum&display=swap');
+
+:root {
+  /* Color Palette - Pastel Tones */
+  --color-primary: #FFDF85; /* Pastel Yellow */
+  --color-primary-hover: #FCE19C;
+  --color-secondary: #B5EAD7; /* Soft Mint */
+  --color-secondary-hover: #C6F1E1;
+  --color-accent: #FFB7B2; /* Baby Pink / Peach */
+  --color-accent-hover: #FFC9C6;
+  --color-bg: #FCFAF6; /* Warm White / Very light Ivory */
+  --color-surface: #FFFFFF;
+  --color-text: #4A403A; /* Charcoal Brown */
+  --color-text-muted: #8E837C;
+  --color-border: #F0EBE1;
+
+  /* Shapes */
+  --radius-sm: 12px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-pill: 999px;
+
+  /* Shadows - Soft and floating */
+  --shadow-sm: 0 4px 12px rgba(212, 203, 191, 0.3);
+  --shadow-md: 0 8px 24px rgba(212, 203, 191, 0.4);
+  --shadow-lg: 0 16px 40px rgba(212, 203, 191, 0.5);
+  
+  /* Transitions */
+  --transition-fast: 0.2s ease;
+  --transition-bounce: 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Quicksand', 'Gowun Dodum', sans-serif;
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  line-height: 1.6;
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-weight: 700;
+  color: var(--color-text);
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+  border: none;
+  background: none;
+  outline: none;
+}
+
+/* Animations */
+@keyframes jelly {
+  0% { transform: scale(1); }
+  25% { transform: scale(0.95); }
+  50% { transform: scale(1.05); }
+  75% { transform: scale(0.98); }
+  100% { transform: scale(1); }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes float {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+  100% { transform: translateY(0); }
+}
